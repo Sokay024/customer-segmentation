@@ -1,0 +1,6 @@
+cluster,segment,customers,share_%,Age,Annual Income (k$),Spending Score (1-100),gender_mix,recommendation
+0,Premium Spenders,41,20.5,30.70731707317073,85.53658536585365,81.7560975609756,71% Female,"Top-priority group. Reward loyalty, offer early access to new products and VIP perks."
+1,Budget-Conscious (older),38,19.0,44.3421052631579,27.86842105263158,25.44736842105263,79% Female,"Price sensitive. Use discounts and value packs, but avoid heavy marketing spend."
+2,Enthusiastic Spenders (younger),41,20.5,24.51219512195122,26.463414634146343,76.0,66% Female,"Spend beyond their income. Push bundles, instalment plans and loyalty points; watch for churn if prices rise."
+3,Cautious High-Earners (older),39,19.5,40.53846153846154,88.25641025641026,16.71794871794872,54% Female,"Big untapped potential. Use targeted promotions, quality/trust messaging and personalised offers to raise spending."
+4,Average Customers,41,20.5,32.75609756097561,54.90243902439025,49.707317073170735,59% Female,"The stable core. Keep engaged with regular, low-cost campaigns and upsell gradually."
